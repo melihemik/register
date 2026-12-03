@@ -4,6 +4,6 @@
     "email": "melihemik@noirlang.tr"
   },
   "records": {
-    "CNAME": "new-melihemik-com-tr.vercel.app"
+    "A": "216.198.79.1"
   }
 }
